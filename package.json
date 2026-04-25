@@ -1,0 +1,19 @@
+{
+  "name": "equate",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "type-check": "turbo type-check",
+    "build": "turbo build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.19.0",
+  "devDependencies": {
+    "turbo": "^2.9.6",
+    "typescript": "^6.0.3"
+  }
+}
